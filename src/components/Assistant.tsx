@@ -3,7 +3,7 @@ import { GoogleGenAI } from '@google/genai';
 import { Send, Bot, User, Loader2 } from 'lucide-react';
 import { motion } from 'motion/react';
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const ai = new GoogleGenAI({ apiKey: import.meta.env.VITE_GEMINI_API_KEY });
 
 const AVATAR_IMG = "https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f42c.svg"; // Delfín
 
